@@ -1,0 +1,1 @@
+Смотри README.md — полная инструкция к Bekon Shop.\n
